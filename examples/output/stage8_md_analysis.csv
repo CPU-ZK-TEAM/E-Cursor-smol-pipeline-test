@@ -1,0 +1,11 @@
+Ligand,Protein_CA_RMSD_Avg,Ligand_RMSD_Avg,Frames,Stability
+lig_359_3,1.455,1.826,50,Good
+lig_140_22,1.513,2.0,50,Good
+lig_344_11,1.514,1.885,50,Good
+lig_342_11,1.542,1.97,50,Good
+lig_298_36,1.624,1.978,50,Good
+lig_297_36,1.66,2.057,50,Good
+lig_125_49,1.665,2.058,50,Good
+lig_126_49,1.752,2.085,50,Good
+lig_19_6,1.757,2.053,50,Good
+lig_93_49,,,0,Error

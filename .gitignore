@@ -1,0 +1,15 @@
+/data/
+/output/
+*.tar
+*.pdb
+*.pdbqt
+*.gro
+*.trr
+*.edr
+*.cpt
+*.log
+*.xtc
+*.dcd
+__pycache__/
+*.pyc
+.venv/
